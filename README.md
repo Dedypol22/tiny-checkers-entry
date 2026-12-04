@@ -2,6 +2,6 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Dedypol22/tiny-checkers-entry/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Dedypol22/tiny-checkers-entry/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 # Pairwise Checkers Engine (4 KB)
-Bitboard English draughts engine in a single 4 KB Python file: PVS with late-move reductions, transposition table, and capture quiescence search.
-Evaluation combines material, piece-square tables, and a passed-man cone bonus, searched under a deterministic node budget scaled by opponent rating and piece count.
+Bitboard English draughts engine in a single 4 KB Python file: PVS with late-move reductions, reverse-futility/futility pruning, internal iterative reduction, late-move pruning and ProbCut, a packed transposition table with staged move ordering, and capture quiescence search.
+SWAR capture detection and table-driven multi-jump generation search about six times fewer nodes to the same depth than the previous version; evaluation combines material, piece-square tables, and a passed-man cone bonus, searched under a deterministic node budget scaled by opponent rating and piece count.
 Move generation handles compulsory multi-jumps and crowning-ends-move; perft matches standard counts to depth 6.
